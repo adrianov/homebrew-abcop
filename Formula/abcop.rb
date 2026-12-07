@@ -1,8 +1,8 @@
 class Abcop < Formula
   desc "Must-have ABC complexity gate for AI-written code"
   homepage "https://github.com/adrianov/abcop"
-  url "https://github.com/adrianov/abcop/archive/refs/tags/v0.23.0.tar.gz"
-  sha256 "6b83e9b475e4cde93c3e745d46c7ce8e4b8af819ef7cc7f9dc9c170813ed0308"
+  url "https://github.com/adrianov/abcop/archive/refs/tags/v0.24.0.tar.gz"
+  sha256 "58673cb738da3414ac06843a01fee1eacc02e7decc479c410fb8094a1868f1f9"
   license "GPL-3.0-or-later"
   head "https://github.com/adrianov/abcop.git", branch: "main"
 
